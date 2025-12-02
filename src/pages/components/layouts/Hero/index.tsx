@@ -8,7 +8,7 @@ import HeroMetricsSection from './HeroMetricsSection';
 const HeroComponent = () => {
     return(
     <>
-    <section className='relative w-full h-full'>
+    <section className='relative w-full h-screen'>
         <div
         className="absolute inset-0 h-full w-full bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-size-[40px_40px]"
         ></div>

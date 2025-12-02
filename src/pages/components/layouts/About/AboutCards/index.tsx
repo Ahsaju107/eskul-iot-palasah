@@ -13,7 +13,7 @@ const AboutCards = () => {
     const StickyCardData = [
         {
             index: '01',
-            title: 'Kamen Rider',
+            title: 'Inul Windows',
             subtitle: 'nguwawor',
             image: '/img/hero.jpeg',
             description:
@@ -87,7 +87,7 @@ const AboutCards = () => {
         <div className="relative sticky-cards w-full h-full" ref={container}>
             {StickyCardData.map((CardData, index) => (
                 <div 
-                    className={`${styles.stickyCard} p-5 rounded-t-lg  sticky-card grid grid-cols-1 lg:grid-cols-2 justify-between w-full min-h-screen bg-linear-to-br from-75% from-slate-950 to-blue-500`} 
+                    className={`${styles.stickyCard} p-5 rounded-xl  sticky-card grid grid-cols-1 lg:grid-cols-2 justify-between w-full min-h-screen bg-slate-950/50 backdrop-blur-sm`} 
                     key={index}
                 >
                     <div className="sticky-card-index text-6xl font-extrabold">

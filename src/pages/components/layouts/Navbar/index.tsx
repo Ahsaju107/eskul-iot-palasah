@@ -5,7 +5,7 @@ import { FaXmark } from "react-icons/fa6";
 import { useState } from "react";
 import Image from "next/image";
 
-const LOGO_PATH = '/img/logo.png';
+const LOGO_PATH = '/img/logo-1.png';
 const LOGO_WIDTH = 40;
 const LOGO_HEIGHT = 40;
 
@@ -22,7 +22,7 @@ const Navbar = () => {
 
     return(
     <>
-        <header className="w-full fixed z-50 top-0 py-3 px-6 backdrop-blur-xs">
+        <header className="w-full fixed z-50 top-0 py-3 px-6">
             {/* desktop navbar */}
             <nav className="md:flex justify-between hidden">
                 <Image alt="logo" src={LOGO_PATH} width={LOGO_WIDTH} height={LOGO_HEIGHT} />

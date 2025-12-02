@@ -39,7 +39,7 @@ const HeroMetricsSection = () => {
 
             gsap.to(counter, {
                 innerText: target,
-                duration: 3,
+                duration: 2,
                 ease: 'power2.out',
                 snap: {innerText: 1},
                 scrollTrigger: {
